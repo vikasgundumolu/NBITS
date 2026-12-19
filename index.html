@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NBITS | Industrial Training</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{background:#080d18;color:#fff;font-family:Inter,sans-serif;line-height:1.7}
+a{text-decoration:none;color:inherit}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 7%;background:#0b1322;border-bottom:1px solid #26334a;position:sticky;top:0;z-index:10}
+.logo{font-size:30px;font-weight:800;letter-spacing:-2px}
+.logo span{color:#2785ff}
+nav{display:flex;gap:23px}
+nav a{color:#a8b5c8;font-size:13px}
+nav a:hover{color:#36c4ff}
+button,.btn{padding:12px 22px;border:0;border-radius:7px;background:#2785ff;color:white;cursor:pointer;font-weight:600}
+.btn:hover,button:hover{background:#1265d5}
+.menu{display:none;background:transparent;font-size:24px}
+.hero{min-height:600px;padding:100px 9%;display:flex;align-items:center;justify-content:space-between;gap:30px;background:radial-gradient(circle at 80%,#17396a,#080d18 45%)}
+.hero-content{max-width:620px}
+.tag{color:#36c4ff;font-size:12px;letter-spacing:3px;font-weight:bold}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.15;margin:22px 0;letter-spacing:-2px}
+h1 span,h2 span{color:#2785ff}
+p{color:#a8b5c8}
+.hero p{max-width:520px}
+.actions{display:flex;gap:15px;margin-top:30px;flex-wrap:wrap}
+.outline{background:transparent;border:1px solid #42536b}
+.circle{width:260px;height:260px;border:2px solid #2785ff;border-radius:50%;display:grid;place-items:center;font-size:120px;font-weight:800;color:#2785ff;box-shadow:0 0 80px #164a8a}
+section{padding:85px 9%;scroll-margin-top:80px}
+.dark{background:#0c1423}
+.heading{text-align:center;margin-bottom:45px}
+.heading h2{font-size:36px;margin:12px 0}
+.heading small{color:#36c4ff;letter-spacing:3px;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#111d30;border:1px solid #26334a;padding:28px;border-radius:12px;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:#2785ff}
+.card h3{margin:12px 0}
+.icon{font-size:35px}
+.card p{font-size:13px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+form{max-width:750px;margin:auto;background:#111d30;border:1px solid #26334a;padding:30px;border-radius:12px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+input,select{width:100%;padding:14px;background:#080f1c;color:white;border:1px solid #34435b;border-radius:7px;outline:none}
+input:focus,select:focus{border-color:#2785ff}
+form button{width:100%;margin-top:20px}
+.msg{margin-top:12px;color:#36c4ff;text-align:center}
+.team{text-align:center}
+.avatar{width:75px;height:75px;border-radius:50%;background:linear-gradient(135deg,#2785ff,#17396a);display:grid;place-items:center;margin:auto;font-size:30px;font-weight:bold}
+.contact{max-width:600px;margin:auto;text-align:center;background:#111d30;padding:35px;border-radius:12px}
+.contact p{margin:12px}
+footer{text-align:center;padding:35px;background:#060a12;border-top:1px solid #26334a}
+footer p{font-size:12px;margin-top:8px}
+#dashboard[hidden]{display:none}
+@media(max-width:800px){
+nav{display:none;position:absolute;top:70px;left:0;width:100%;background:#0c1423;padding:25px;flex-direction:column}
+nav.active{display:flex}
+.menu{display:block}
+header .btn{margin-left:auto;margin-right:15px}
+.hero{flex-direction:column;text-align:center;padding:70px 6%}
+.hero p{margin:auto}
+.circle{width:210px;height:210px;font-size:90px}
+.grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){
+.grid,.about,.formgrid{grid-template-columns:1fr}
+section{padding:65px 5%}
+.heading h2{font-size:28px}
+h1{font-size:42px}
+form{padding:20px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<a class="logo" href="#home">N<span>BITS</span>.</a>
+<nav id="nav">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#training">Training</a>
+<a href="#projects">Projects</a>
+<a href="#team">Our Team</a>
+<a href="#contact">Contact</a>
+<a href="#login">Student Login</a>
+</nav>
+<a class="btn" href="#register">Register</a>
+<button class="menu" onclick="document.getElementById('nav').classList.toggle('active')">☰</button>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+<div class="hero-content">
+<span class="tag">WELCOME TO NBITS</span>
+<h1>Build Your Skills.<br><span>Shape Your Future.</span></h1>
+<p>Learn industry-ready technologies, develop real-time projects and prepare yourself for the future with NBITS Industrial Training.</p>
+<div class="actions">
+<a href="#register" class="btn">Start Your Journey →</a>
+<a href="#about" class="btn outline">Explore NBITS</a>
+</div>
+</div>
+<div class="circle">N</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="heading">
+<small>WHO WE ARE</small>
+<h2>About <span>NBITS</span></h2>
+<p>Transforming students into skilled technology professionals.</p>
+</div>
+<div class="about">
+<div class="card">
+<h3>Our Mission</h3>
+<p>NBITS is an industrial training initiative based in Visakhapatnam, Andhra Pradesh. We focus on practical learning, technical education and real-time projects.</p>
+</div>
+<div class="card">
+<h3>Our Vision</h3>
+<p>To empower students with technical knowledge, professional skills and industry-oriented experience.</p>
+</div>
+</div>
+</section>
+
+<!-- TRAINING -->
+<section class="dark" id="training">
+<div class="heading">
+<small>WHAT WE OFFER</small>
+<h2>Our <span>Training Programs</span></h2>
+<p>Explore technologies and build your technical foundation.</p>
+</div>
+<div class="grid">
+<div class="card"><div class="icon">🐍</div><h3>Python</h3><p>Learn programming fundamentals and practical applications.</p></div>
+<div class="card"><div class="icon">☕</div><h3>Java Development</h3><p>Learn OOP concepts and Java development.</p></div>
+<div class="card"><div class="icon">💻</div><h3>C Programming</h3><p>Build programming logic and problem-solving skills.</p></div>
+<div class="card"><div class="icon">⚙️</div><h3>C++</h3><p>Understand object-oriented programming.</p></div>
+<div class="card"><div class="icon">🌐</div><h3>Web Development</h3><p>Create modern and responsive websites.</p></div>
+<div class="card"><div class="icon">🚀</div><h3>Real-Time Projects</h3><p>Apply your technical knowledge through projects.</p></div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<div class="heading">
+<small>LEARN THROUGH EXPERIENCE</small>
+<h2>Real-Time <span>Projects</span></h2>
+<p>Turn your knowledge into practical experience.</p>
+</div>
+<div class="grid">
+<div class="card"><small>01 / WEB DEVELOPMENT</small><h3>Website Development</h3><p>Build responsive web applications.</p></div>
+<div class="card"><small>02 / JAVA</small><h3>Java Applications</h3><p>Develop software using Java.</p></div>
+<div class="card"><small>03 / PYTHON</small><h3>Python Projects</h3><p>Build useful applications with Python.</p></div>
+</div>
+</section>
+
+<!-- REGISTRATION -->
+<section class="dark" id="register">
+<div class="heading">
+<small>JOIN NBITS</small>
+<h2>Student <span>Registration</span></h2>
+<p>Enter your details to register for training.</p>
+</div>
+<form id="regForm">
+<div class="formgrid">
+<input id="name" placeholder="Full Name" required>
+<input id="email" type="email" placeholder="Email Address" required>
+<input id="mobile" type="tel" pattern="[0-9]{10}" placeholder="Mobile Number" required>
+<input id="college" placeholder="College Name" required>
+<input id="branch" placeholder="Branch / Department" required>
+<select id="year" required>
+<option value="">Select Year</option>
+<option>1st Year</option><option>2nd Year</option>
+<option>3rd Year</option><option>4th Year</option>
+</select>
+<input id="pin" placeholder="PIN / Hall Ticket Number" required>
+</div>
+<button type="submit">Submit Registration →</button>
+<p id="regMsg" class="msg"></p>
+</form>
+</section>
+
+<!-- LOGIN -->
+<section id="login">
+<div class="heading">
+<small>STUDENT ACCESS</small>
+<h2>Student <span>Login</span></h2>
+<p>Login using your registered PIN and email.</p>
+</div>
+<form id="loginForm">
+<input id="loginPin" placeholder="PIN / Hall Ticket Number" required>
+<br><br>
+<input id="loginEmail" type="email" placeholder="Registered Email" required>
+<button type="submit">Login to Dashboard →</button>
+<p id="loginMsg" class="msg"></p>
+</form>
+</section>
+
+<!-- DASHBOARD -->
+<section class="dark" id="dashboard" hidden>
+<div class="heading">
+<small>STUDENT SPACE</small>
+<h2>Student <span>Dashboard</span></h2>
+<p id="welcome"></p>
+</div>
+<div class="contact">
+<h3>Your Details</h3>
+<p id="details"></p>
+<button onclick="logout()">Logout</button>
+</div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+<div class="heading">
+<small>THE PEOPLE BEHIND NBITS</small>
+<h2>Meet Our <span>Team</span></h2>
+<p>Our team is here to support your journey.</p>
+</div>
+<div class="grid">
+<div class="card team"><div class="avatar">G</div><h3>Gowtham</h3><p>Customer Executive</p></div>
+<div class="card team"><div class="avatar">S</div><h3>Shanmukh</h3><p>Staff</p></div>
+<div class="card team"><div class="avatar">S</div><h3>Sai Teja</h3><p>Staff</p></div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="dark" id="contact">
+<div class="heading">
+<small>GET IN TOUCH</small>
+<h2>Contact <span>NBITS</span></h2>
+<p>Have questions? Our team is ready to help.</p>
+</div>
+<div class="contact">
+<h3>NBITS Industrial Training</h3>
+<p>📍 Visakhapatnam, Andhra Pradesh</p>
+<p>✉️ <a href="mailto:h47643009@gmail.com" style="color:#36c4ff">h47643009@gmail.com</a></p>
+<p>For training enquiries and student support, contact our team.</p>
+</div>
+</section>
+
+<footer>
+<a class="logo" href="#home">N<span>BITS</span>.</a>
+<p>Building Skills. Creating Opportunities.</p>
+<p>© 2026 NBITS. All Rights Reserved.</p>
+</footer>
+
+<script>
+function getStudents(){
+return JSON.parse(localStorage.getItem("nbits_students") || "[]");
+}
+
+document.getElementById("regForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+let student={
+name:document.getElementById("name").value.trim(),
+email:document.getElementById("email").value.trim().toLowerCase(),
+mobile:document.getElementById("mobile").value.trim(),
+college:document.getElementById("college").value.trim(),
+branch:document.getElementById("branch").value.trim(),
+year:document.getElementById("year").value,
+pin:document.getElementById("pin").value.trim().toUpperCase()
+};
+
+let students=getStudents();
+
+if(students.some(s=>s.pin===student.pin)){
+document.getElementById("regMsg").textContent="This PIN is already registered.";
+return;
+}
+
+students.push(student);
+localStorage.setItem("nbits_students",JSON.stringify(students));
+
+document.getElementById("regMsg").textContent="Registration successful! You can now login.";
+this.reset();
+});
+
+document.getElementById("loginForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+let pin=document.getElementById("loginPin").value.trim().toUpperCase();
+let email=document.getElementById("loginEmail").value.trim().toLowerCase();
+
+let student=getStudents().find(s=>s.pin===pin && s.email===email);
+
+if(!student){
+document.getElementById("loginMsg").textContent="Invalid PIN or email. Please try again.";
+return;
+}
+
+sessionStorage.setItem("nbits_session",JSON.stringify(student));
+showDashboard(student);
+document.getElementById("loginMsg").textContent="Login successful!";
+document.getElementById("dashboard").scrollIntoView({behavior:"smooth"});
+});
+
+function showDashboard(s){
+document.getElementById("dashboard").hidden=false;
+document.getElementById("welcome").textContent="Welcome, "+s.name+"!";
+document.getElementById("details").innerHTML=
+"PIN: "+escapeHTML(s.pin)+"<br>"+
+"Email: "+escapeHTML(s.email)+"<br>"+
+"Mobile: "+escapeHTML(s.mobile)+"<br>"+
+"College: "+escapeHTML(s.college)+"<br>"+
+"Branch: "+escapeHTML(s.branch)+"<br>"+
+"Year: "+escapeHTML(s.year);
+}
+
+function escapeHTML(value){
+return String(value).replace(/[&<>"']/g,c=>({
+"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"
+})[c]);
+}
+
+function logout(){
+sessionStorage.removeItem("nbits_session");
+document.getElementById("dashboard").hidden=true;
+document.getElementById("loginMsg").textContent="You have logged out.";
+document.getElementById("login").scrollIntoView({behavior:"smooth"});
+}
+
+let saved=sessionStorage.getItem("nbits_session");
+if(saved) showDashboard(JSON.parse(saved));
+</script>
+
+</body>
+</html>
